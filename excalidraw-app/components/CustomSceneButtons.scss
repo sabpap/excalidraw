@@ -1,0 +1,13 @@
+// Yellow styling for custom MongoDB buttons
+.custom-menu-item--yellow {
+  --icon-fill-color: #f59e0b !important;
+
+  &:hover {
+    background-color: rgba(245, 158, 11, 0.1) !important;
+  }
+
+  .dropdown-menu-item__icon,
+  svg {
+    color: #f59e0b !important;
+  }
+}

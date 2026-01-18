@@ -28,15 +28,11 @@ const firebaseStorage: StorageBackend = {
   },
   loadFromStorageBackend: loadFromFirebase,
   saveFilesToStorageBackend: async ({ prefix, files }) => {
-    // saveFilesToFirebase returns arrays; convert to Maps per interface
     const { savedFiles, erroredFiles } = await saveFilesToFirebase({
       prefix,
       files,
     });
-    return {
-      savedFiles: new Map(savedFiles.map((id) => [id, true] as const)),
-      erroredFiles: new Map(erroredFiles.map((id) => [id, true] as const)),
-    };
+    return { savedFiles, erroredFiles };
   },
   loadFilesFromStorageBackend: loadFilesFromFirebase,
   saveSceneForMigration: saveSceneToFirebaseForMigration,

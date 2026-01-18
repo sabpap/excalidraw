@@ -7,8 +7,9 @@
 
   .top-right-ui {
     display: flex;
-    justify-content: center;
-    align-items: flex-start;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 0.5rem;
   }
 
   .footer-center {
